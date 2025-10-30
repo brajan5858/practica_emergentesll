@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Noticias</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>📰 Portal de Noticias</h1>
+    <a href="{{ url_for('add') }}">Agregar noticia ➕</a>
+    <hr>
+
+    {% if noticias %}
+        {% for n in noticias %}
+            <div class="noticia">
+                <h2>{{ n.titulo }}</h2>
+                <p>{{ n.contenido }}</p>
+                <small>{{ n.fecha }}</small><br>
+                <a href="{{ url_for('delete', index=loop.index0) }}" onclick="return confirm('¿Eliminar esta noticia?')">🗑️ Eliminar</a>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p>No hay noticias aún.</p>
+    {% endif %}
+</body>
+</html>

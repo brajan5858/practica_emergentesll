@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f6f6f6;
+    padding: 20px;
+}
+
+h1 {
+    color: #004080;
+}
+
+a {
+    color: #004080;
+    text-decoration: none;
+}
+
+.noticia {
+    background-color: rgb(117, 221, 131);
+    border-radius: 8px;
+    box-shadow: 0 0 5px #ccc;
+    padding: 15px;
+    margin-bottom: 10px;
+}
